@@ -1,0 +1,9 @@
+[submodule "Kodnest-Auth-Netflix"]
+	path = Kodnest-Auth-Netflix
+	url = https://github.com/Monica-R-Kashyapa/Kodnest-Auth-Netflix.git
+[submodule "KodBank"]
+	path = KodBank
+	url = https://github.com/Monica-R-Kashyapa/KodBank.git
+[submodule "kodnest_kodbank"]
+	path = kodnest_kodbank
+	url = https://github.com/Monica-R-Kashyapa/kodnest_kodbank.git
